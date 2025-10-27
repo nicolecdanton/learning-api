@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "cohort": 1,
+      "liked_posts": [1, 6, 8, 13]
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "cohort": 1,
+      "liked_posts": [4, 10, 14]
+    },
+    {
+      "id": 3,
+      "name": "Carla Nguyen",
+      "email": "carla@example.com",
+      "cohort": 2,
+      "liked_posts": [2, 7, 12]
+    },
+    {
+      "id": 4,
+      "name": "David Lee",
+      "email": "david@example.com",
+      "cohort": 2,
+      "liked_posts": [5, 9, 15]
+    },
+    {
+      "id": 5,
+      "name": "Ella Brown",
+      "email": "ella@example.com",
+      "cohort": 3,
+      "liked_posts": [3, 11]
+    }
+  ],
+
+  "topics": [
+    { "id": 1, "name": "Data Science" },
+    { "id": 2, "name": "Web Development" },
+    { "id": 3, "name": "Machine Learning" },
+    { "id": 4, "name": "Career Growth" },
+    { "id": 5, "name": "Design Thinking" }
+  ],
+
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with Python",
+      "body": "A quick guide to setting up your Python environment.",
+      "date": "2025-01-05",
+      "topicId": 1,
+      "total_likes": 1
+    },
+    {
+      "id": 2,
+      "title": "Exploratory Data Analysis with Pandas",
+      "body": "Learn to clean and explore data effectively using Pandas.",
+      "date": "2025-01-20",
+      "topicId": 1,
+      "total_likes": 10
+    },
+    {
+      "id": 3,
+      "title": "Data Visualization Best Practices",
+      "body": "How to make your data tell a story using Matplotlib and Seaborn.",
+      "date": "2025-02-01",
+      "topicId": 1,
+      "total_likes": 24
+    },
+    {
+      "id": 4,
+      "title": "Building Your First Website",
+      "body": "An introduction to HTML, CSS, and JavaScript.",
+      "date": "2025-02-10",
+      "topicId": 2,
+      "total_likes": 90
+    },
+    {
+      "id": 5,
+      "title": "Understanding Flexbox and Grid",
+      "body": "A visual guide to CSS layout systems.",
+      "date": "2025-02-18",
+      "topicId": 2,
+      "total_likes": 7
+    },
+    {
+      "id": 6,
+      "title": "Optimizing Web Performance",
+      "body": "Improve loading times using lazy loading and minification.",
+      "date": "2025-02-25",
+      "topicId": 2,
+      "total_likes": 5
+    },
+    {
+      "id": 7,
+      "title": "Why Linear Regression Still Matters",
+      "body": "Exploring the foundations of ML models.",
+      "date": "2025-03-01",
+      "topicId": 3,
+      "total_likes": 8
+    },
+    {
+      "id": 8,
+      "title": "Decision Trees Explained",
+      "body": "An intuitive approach to splitting data in ML models.",
+      "date": "2025-03-10",
+      "topicId": 3,
+      "total_likes": 6
+    },
+    {
+      "id": 9,
+      "title": "Feature Engineering Tips",
+      "body": "Extract meaningful features to improve model accuracy.",
+      "date": "2025-03-20",
+      "topicId": 3,
+      "total_likes": 6
+    },
+    {
+      "id": 10,
+      "title": "Networking for Career Growth",
+      "body": "Tips on expanding your professional connections.",
+      "date": "2025-03-18",
+      "topicId": 4,
+      "total_likes": 1
+    },
+    {
+      "id": 11,
+      "title": "Building Your Personal Brand",
+      "body": "Strategies for standing out on LinkedIn and beyond.",
+      "date": "2025-03-25",
+      "topicId": 4,
+      "total_likes": 1
+    },
+    {
+      "id": 12,
+      "title": "How to Prepare for Tech Interviews",
+      "body": "Practice patterns and frameworks for success.",
+      "date": "2025-04-01",
+      "topicId": 4,
+      "total_likes": 1
+    },
+    {
+      "id": 13,
+      "title": "Design Thinking for Engineers",
+      "body": "How to apply creativity in problem solving.",
+      "date": "2025-04-02",
+      "topicId": 5,
+      "total_likes": 11
+    },
+    {
+      "id": 14,
+      "title": "Empathy in Design",
+      "body": "Understanding user needs through observation and interviews.",
+      "date": "2025-04-10",
+      "topicId": 5,
+      "total_likes": 14
+    },
+    {
+      "id": 15,
+      "title": "Prototyping Fast",
+      "body": "How to turn ideas into tangible solutions quickly.",
+      "date": "2025-04-20",
+      "topicId": 5,
+      "total_likes": 7
+    }
+  ]
+}
